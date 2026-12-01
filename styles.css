@@ -222,9 +222,9 @@ nav a:hover,.text-link:hover,.back-link:hover{color:#fff}
   .card-body{padding:20px}
   .contact h2{font-size:49px}
 }
-/* celular: selos fora da capa */
-@media(max-width:760px){
-  .card-visual.visual-game,.featured .card-visual.visual-game{aspect-ratio:auto;height:calc((100vw - 62px) * 9 / 16 + 96px)}
-  .visual-game .visual-label{top:10px}
-  .visual-game .visual-index{bottom:10px}
-}
+/* ===== Capa do jogo: selos fora da imagem e alinhados às bordas dela ===== */
+.card-visual.visual-game,.featured .card-visual.visual-game{height:auto;min-height:0;aspect-ratio:auto;align-self:center;grid-template-columns:100%;padding:50px 0;background-origin:content-box}
+.card-visual.visual-game::before{content:"";width:100%;aspect-ratio:16/9}
+.visual-game .visual-label,.visual-game .visual-index{height:26px;display:flex;align-items:center;padding:0 12px;line-height:1}
+.visual-game .visual-label{top:12px;left:0}
+.visual-game .visual-index{bottom:12px;right:0}
