@@ -222,3 +222,9 @@ nav a:hover,.text-link:hover,.back-link:hover{color:#fff}
   .card-body{padding:20px}
   .contact h2{font-size:49px}
 }
+/* celular: selos fora da capa */
+@media(max-width:760px){
+  .card-visual.visual-game,.featured .card-visual.visual-game{aspect-ratio:auto;height:calc((100vw - 62px) * 9 / 16 + 96px)}
+  .visual-game .visual-label{top:10px}
+  .visual-game .visual-index{bottom:10px}
+}
